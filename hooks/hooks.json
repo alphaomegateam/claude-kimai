@@ -1,1 +1,17 @@
-{ "modules": ["./register.tsx"] }
+{
+  "modules": ["./register.tsx"],
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__kimai__timer|mcp__kimai__timesheet",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/bin/kimai-timer-guard\" hook",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}
