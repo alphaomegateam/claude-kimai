@@ -47,6 +47,13 @@
       "description": "How often the footer chip checks Kimai for running timers (at least 15)",
       "default": 60,
       "required": false
+    },
+    "oneTimerPerCustomer": {
+      "type": "boolean",
+      "title": "One running timer per customer",
+      "description": "Block Claude from starting a second running Kimai timer (via the Kimai MCP) for a customer that already has one. Override once with `kimai-timer-guard allow <customer_id>`.",
+      "default": true,
+      "required": false
     }
   }
 }
